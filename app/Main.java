@@ -8,14 +8,14 @@ public class Main {
     public static void main(String[] args) {
 
         Cat cat = new Cat(
-                "Mimi",
-                3,
-                4.2,
-                FurColor.BLACK,
-                true,
-                "Fish",
-                25,
-                true
+                "Luna",
+                2,
+                3.8,
+                FurColor.CALICO,
+                false,
+                "Chicken",
+                30,
+                false
         );
 
         cat.makeSound();
@@ -26,7 +26,7 @@ public class Main {
 
         cat.move(10, 20);
 
-        cat.move(3, "mouse");
+        cat.move(3, "bird");
 
         cat.purr();
 
